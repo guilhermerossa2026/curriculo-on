@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gustavo Rossa | Especialista em Power BI & Analista de Dados</title>
+    <meta name="description" content="Currículo e Portfólio de Gustavo Rossa, Especialista em Power BI com +6 anos de experiência, graduando em Engenharia de Computação e pioneiro em Business Intelligence do zero. Contratação PJ disponível.">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="img/foto-perfil.jpg">
+    
+    <!-- FontAwesome para Ícones Web Premium -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <!-- Estilos Personalizados -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Canvas de Partículas para Background de Fluxo de Dados -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Cabeçalho (Navbar Glassmorphism) -->
+    <header class="navbar">
+        <a href="#" class="logo" id="nav-logo">
+            <i class="fa-solid fa-chart-line"></i> G.ROSSA<span>DATA ANALYTICS</span>
+        </a>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#about" id="lnk-about">Sobre</a></li>
+                <li><a href="#kpis" id="lnk-kpis">Métricas</a></li>
+                <li><a href="#skills" id="lnk-skills">Habilidades</a></li>
+                <li><a href="#portfolio" id="lnk-portfolio">Portfólio</a></li>
+                <li><a href="#contact" id="lnk-contact">Contato</a></li>
+            </ul>
+        </nav>
+        <!-- Link do WhatsApp Rápido -->
+        <a href="https://api.whatsapp.com/send?phone=5548999439037&text=Olá%20Gustavo,%20tudo%20bem?%20Vi%20seu%20portfólio%20e%20quero%20conversar%20mais%20sobre%20soluções%20de%20BI" target="_blank" class="btn-nav-whatsapp" id="btn-quick-whatsapp">
+            <i class="fa-brands fa-whatsapp"></i> Falar Conosco
+        </a>
+    </header>
+
+    <!-- Conteúdo Principal -->
+    <main>
+
+        <!-- SEÇÃO HERO -->
+        <section class="hero" id="hero">
+            <div class="hero-content">
+                <div class="hero-subtitle">
+                    Gustavo Rossa | Engenharia de Computação & Analytics
+                </div>
+                <h1 class="hero-title">
+                    Transformando dados brutos em <span>Inteligência Estratégica</span>
+                </h1>
+                
+                <!-- Subtítulo Animado pelo JS (Typewriter) -->
+                <div class="hero-typing" id="hero-typing-text"></div>
+                
+                <div class="hero-actions">
+                    <a href="#portfolio" class="btn-primary" id="hero-btn-portfolio">
+                        <i class="fa-solid fa-chart-pie"></i> Ver Projetos
+                    </a>
+                    <a href="https://api.whatsapp.com/send?phone=5548999439037&text=Olá%20Gustavo,%20tudo%20bem?%20Vi%20seu%20portfólio%20e%20quero%20conversar%20mais%20sobre%20soluções%20de%20BI" target="_blank" class="btn-secondary" id="hero-btn-whatsapp">
+                        <i class="fa-brands fa-whatsapp" style="color: #00ff87;"></i> Contratar PJ
+                    </a>
+                </div>
+            </div>
+
+            <!-- Moldura e Avatar de Gustavo -->
+            <div class="hero-visual">
+                <div class="tech-decor"></div>
+                <div class="tech-decor-2"></div>
+                <div class="photo-container glass-panel">
+                    <img src="img/foto-perfil.jpg" alt="Gustavo Rossa" id="img-gustavo">
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO MÉTRICAS (EXECUTIVE DASHBOARD) -->
+        <section class="section-container" id="kpis-section">
+            <div class="dashboard-kpis">
+                
+                <!-- KPI 1 -->
+                <div class="kpi-card glass-panel" id="kpi-1">
+                    <div class="kpi-icon"><i class="fa-solid fa-business-time"></i></div>
+                    <div class="kpi-number" data-target="6">+0</div>
+                    <div class="kpi-title">Anos de Mercado</div>
+                    <div class="kpi-desc">Atuação contínua como especialista de dados</div>
+                </div>
+
+                <!-- KPI 2 -->
+                <div class="kpi-card glass-panel" id="kpi-2">
+                    <div class="kpi-icon"><i class="fa-solid fa-code-fork"></i></div>
+                    <div class="kpi-number" data-target="100">0%</div>
+                    <div class="kpi-title">Implantação do Zero</div>
+                    <div class="kpi-desc">Cultura analítica criada do absoluto zero</div>
+                </div>
+
+                <!-- KPI 3 -->
+                <div class="kpi-card glass-panel" id="kpi-3">
+                    <div class="kpi-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                    <div class="kpi-number" data-target="24">0</div>
+                    <div class="kpi-title">Anos de Idade</div>
+                    <div class="kpi-desc">Inovação e vigor tecnológico alinhados</div>
+                </div>
+
+                <!-- KPI 4 -->
+                <div class="kpi-card glass-panel" id="kpi-4">
+                    <div class="kpi-icon"><i class="fa-solid fa-briefcase"></i></div>
+                    <div class="kpi-number" style="font-size: 2.2rem; margin-top: 15px;">PJ</div>
+                    <div class="kpi-title" style="margin-top: 10px;">Contratação Direta</div>
+                    <div class="kpi-desc">Emissão de notas fiscais e agilidade de negócios</div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SEÇÃO SOBRE & EXPERIÊNCIA -->
+        <section class="section-container" id="about">
+            <div class="section-header">
+                <div class="section-badge">Minha Trajetória</div>
+                <h2 class="section-title">Sobre Mim & <span>Experiência</span></h2>
+            </div>
+
+            <div class="about-grid">
+                
+                <!-- Informações e Perfil de Gustavo -->
+                <div class="about-text">
+                    <h3>Perfil Analítico e Engenharia de Software</h3>
+                    <p>
+                        Sou estudante de <strong>Engenharia de Computação</strong>, o que me dá uma base matemática, de algoritmos e de infraestrutura extremamente sólida. Ao longo de <strong>mais de 6 anos de carreira na área de tecnologia e dados</strong>, especializei-me no ecossistema do <strong>Power BI</strong>.
+                    </p>
+                    <p>
+                        Minha atuação é voltada para resolver gargalos reais de negócios: desenhar arquiteturas de dados robustas, extrair KPIs críticos de forma dinâmica e treinar equipes para migrarem da tomada de decisão intuitiva para a cultura baseada em dados (data-driven).
+                    </p>
+                    
+                    <div class="about-highlights">
+                        <div class="highlight-box glass-panel" id="hl-1">
+                            <h4>Foco Inovador</h4>
+                            <p>Projetos pensados com interface incrível para reter a atenção e facilitar a leitura do usuário.</p>
+                        </div>
+                        <div class="highlight-box glass-panel" id="hl-2">
+                            <h4>Arquitetura Estável</h4>
+                            <p>Modelagem de dados eficiente utilizando as melhores práticas globais de ETL e modelagem dimensional.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Linha do Tempo Profissional -->
+                <div class="timeline">
+                    
+                    <!-- Empresa Atual -->
+                    <div class="timeline-item" id="xp-1">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-header">
+                            <div class="timeline-title">
+                                <h4>Analista de Dados Power BI</h4>
+                                <div class="timeline-company">Bendo Transportes <span class="timeline-tag">Atual</span></div>
+                            </div>
+                            <div class="timeline-date">2024 - Presente</div>
+                        </div>
+                        <div class="timeline-body">
+                            <p>
+                                Atuação estratégica de ponta a ponta no ecossistema de inteligência e logística do grupo Bendo.
+                            </p>
+                            <ul class="timeline-highlights">
+                                <li>Liderança na modelagem de dashboards para controle financeiro e operacional de grande frota logística.</li>
+                                <li>Integração de múltiplos sistemas ERP com Power BI por meio de APIs corporativas e bancos de dados relacionais.</li>
+                                <li>Implementação de análise preditiva de custos de manutenção e faturamento mensal.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Empresa de Destaque (Pagé) -->
+                    <div class="timeline-item" id="xp-2">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-header">
+                            <div class="timeline-title">
+                                <h4>Analista & Implantador de Power BI</h4>
+                                <div class="timeline-company">Industrial Pagé <span class="timeline-tag">Sucesso Global</span></div>
+                            </div>
+                            <div class="timeline-date">2021 - 2024</div>
+                        </div>
+                        <div class="timeline-body">
+                            <p>
+                                <strong>Desafio de Impacto:</strong> Fui o responsável pela <strong>implantação do Power BI do absoluto zero</strong> na empresa, que atua em nível nacional e internacional e nunca havia trabalhado com soluções modernas de Business Intelligence.
+                            </p>
+                            <ul class="timeline-highlights">
+                                <li>Criou toda a infraestrutura física e lógica de BI: montagem de Data Warehouse e pipelines ETL organizados.</li>
+                                <li>Desenvolveu dashboards estratégicos para controle industrial, produtividade e métricas de exportação.</li>
+                                <li>Evitou centenas de horas de retrabalho manual em planilhas, gerando automação e confiabilidade de 100%.</li>
+                                <li>Treinou os executivos e gestores para o uso analítico diário da ferramenta.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO MATRIZ DE HABILIDADES (INTERATIVE DASHBOARD) -->
+        <section class="section-container" id="skills">
+            <div class="section-header">
+                <div class="section-badge">Skill Matrix</div>
+                <h2 class="section-title">Painel de <span>Habilidades</span></h2>
+            </div>
+
+            <div class="skills-wrapper">
+                
+                <!-- Dashboard de Gráficos de Habilidades Simulados -->
+                <div class="skills-interactive-dashboard glass-panel" id="skills-interactive">
+                    <div class="skills-matrix-title">
+                        <i class="fa-solid fa-microchip"></i> NIVELAMENTO DE CORE SKILLS
+                    </div>
+                    <div class="dashboard-graph">
+                        
+                        <!-- Skill 1 -->
+                        <div class="graph-row">
+                            <div class="graph-label">
+                                <span>Power BI, DAX & ETL (M)</span>
+                                <span>98%</span>
+                            </div>
+                            <div class="graph-bar-container">
+                                <div class="graph-bar-fill" data-width="98%"></div>
+                            </div>
+                        </div>
+
+                        <!-- Skill 2 -->
+                        <div class="graph-row">
+                            <div class="graph-label">
+                                <span>Engenharia de Computação & SQL</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="graph-bar-container">
+                                <div class="graph-bar-fill" data-width="90%"></div>
+                            </div>
+                        </div>
+
+                        <!-- Skill 3 -->
+                        <div class="graph-row">
+                            <div class="graph-label">
+                                <span>Arquitetura de Dados & APIs</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="graph-bar-container">
+                                <div class="graph-bar-fill" data-width="85%"></div>
+                            </div>
+                        </div>
+
+                        <!-- Skill 4 -->
+                        <div class="graph-row">
+                            <div class="graph-label">
+                                <span>Treinamento & Implantação do Zero</span>
+                                <span>95%</span>
+                            </div>
+                            <div class="graph-bar-container">
+                                <div class="graph-bar-fill" data-width="95%"></div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Detalhes de Cada Competência -->
+                <div class="skills-grid">
+                    
+                    <div class="skill-tag-card glass-panel" id="sk-1">
+                        <i class="fa-solid fa-chart-column"></i>
+                        <h5>Power BI / DAX</h5>
+                        <p>Fórmulas DAX complexas, relacionamentos complexos, otimização de performance e design UI de relatórios.</p>
+                    </div>
+
+                    <div class="skill-tag-card glass-panel" id="sk-2">
+                        <i class="fa-solid fa-database"></i>
+                        <h5>SQL & ETL</h5>
+                        <p>Extração e modelagem robusta de bancos PostgreSQL, MySQL, SQL Server com pipelines Power Query organizados.</p>
+                    </div>
+
+                    <div class="skill-tag-card glass-panel comp-eng" id="sk-3">
+                        <i class="fa-solid fa-terminal"></i>
+                        <h5>Engenharia</h5>
+                        <p>Matemática computacional, modelagem preditiva com Python, lógica de hardware e design de sistemas integrados.</p>
+                    </div>
+
+                    <div class="skill-tag-card glass-panel comp-eng" id="sk-4">
+                        <i class="fa-solid fa-people-arrows"></i>
+                        <h5>Consultoria / PJ</h5>
+                        <p>Autonomia corporativa para levantar requisitos, faturamento direto, governança de dados e treinamento corporativo.</p>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SEÇÃO PORTFÓLIO DE PROJETOS -->
+        <section class="section-container" id="portfolio">
+            <div class="section-header">
+                <div class="section-badge">Case Studies</div>
+                <h2 class="section-title">Portfólio de <span>Projetos</span></h2>
+            </div>
+
+            <div class="portfolio-list-vertical">
+                
+                <!-- Projeto 1: Logística Bendo (Imagem à Esquerda) -->
+                <div class="project-row-alternated glass-panel" id="proj-1">
+                    <div class="project-visual-col">
+                        <!-- Carrossel de Imagens -->
+                        <div class="carousel-container" data-project="proj-1">
+                            <div class="carousel-track">
+                                <div class="carousel-image-wrapper active"><img src="img/dash-frotas/dashboard-frotas0.png" alt="Dashboard de Frotas 1" class="carousel-img"></div>
+                                <div class="carousel-image-wrapper"><img src="img/dash-frotas/dashboard-frotas1.png" alt="Dashboard de Frotas 2" class="carousel-img"></div>
+                                <div class="carousel-image-wrapper"><img src="img/dash-frotas/dashboard-frotas2.png" alt="Dashboard de Frotas 3" class="carousel-img"></div>
+                            </div>
+                            <!-- Controles -->
+                            <button class="carousel-ctrl prev" aria-label="Anterior"><i class="fa-solid fa-chevron-left"></i></button>
+                            <button class="carousel-ctrl next" aria-label="Próximo"><i class="fa-solid fa-chevron-right"></i></button>
+                            <!-- Dots -->
+                            <div class="carousel-dots">
+                                <span class="dot active" data-slide="0"></span>
+                                <span class="dot" data-slide="1"></span>
+                                <span class="dot" data-slide="2"></span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info-col">
+                        <div class="project-tags">
+                            <span class="project-tag">Power BI</span>
+                            <span class="project-tag">API REST</span>
+                            <span class="project-tag">Logística</span>
+                        </div>
+                        <h4>Dashboard Logístico & Frotas</h4>
+                        <div class="project-client-badge">Bendo Transportes</div>
+                        <p>
+                            Desenvolvimento de um ecossistema analítico focado em controle de rotas, telemetria ativa e custos operacionais de frota logística pesada. Integrado diretamente a bancos de dados relacionais e APIs de rastreamento para dashboards atualizados em tempo real.
+                        </p>
+                        <button class="btn-primary btn-open-case" data-project="proj-1">
+                            Ver Detalhes do Case <i class="fa-solid fa-circle-info"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Projeto 2: Industrial Pagé (Imagem à Direita) -->
+                <div class="project-row-alternated glass-panel" id="proj-2">
+                    <div class="project-visual-col">
+                        <!-- Carrossel de Imagens -->
+                        <div class="carousel-container" data-project="proj-2">
+                            <div class="carousel-track">
+                                <div class="carousel-image-wrapper active"><img src="img/dash-vendas/dashboard-vendas0.png" alt="Dashboard de Vendas 1" class="carousel-img"></div>
+                                <div class="carousel-image-wrapper"><img src="img/dash-vendas/dashboard-vendas1.png" alt="Dashboard de Vendas 2" class="carousel-img"></div>
+                                <div class="carousel-image-wrapper"><img src="img/dash-vendas/dashboard-vendas2.png" alt="Dashboard de Vendas 3" class="carousel-img"></div>
+                                <div class="carousel-image-wrapper"><img src="img/dash-vendas/dashboard-vendas3.png" alt="Dashboard de Vendas 4" class="carousel-img"></div>
+                            </div>
+                            <!-- Controles -->
+                            <button class="carousel-ctrl prev" aria-label="Anterior"><i class="fa-solid fa-chevron-left"></i></button>
+                            <button class="carousel-ctrl next" aria-label="Próximo"><i class="fa-solid fa-chevron-right"></i></button>
+                            <!-- Dots -->
+                            <div class="carousel-dots">
+                                <span class="dot active" data-slide="0"></span>
+                                <span class="dot" data-slide="1"></span>
+                                <span class="dot" data-slide="2"></span>
+                                <span class="dot" data-slide="3"></span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info-col">
+                        <div class="project-tags">
+                            <span class="project-tag">Power BI</span>
+                            <span class="project-tag">ETL Server</span>
+                            <span class="project-tag">Pioneirismo</span>
+                        </div>
+                        <h4>Implantação Corporativa Zero a Um</h4>
+                        <div class="project-client-badge">Industrial Pagé (Nacional/Int.)</div>
+                        <p>
+                            Case real de implantação da cultura de Business Intelligence do absoluto zero na Industrial Pagé. Migração completa de controles manuais em planilhas para dashboards dinâmicos de produção industrial, produtividade interna e análise de exportações globais.
+                        </p>
+                        <button class="btn-primary btn-open-case" data-project="proj-2">
+                            Ver Detalhes do Case <i class="fa-solid fa-circle-info"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Projeto 3: Dashboard Comercial (Imagem à Esquerda) -->
+                <div class="project-row-alternated glass-panel" id="proj-3">
+                    <div class="project-visual-col">
+                        <!-- Carrossel de Imagens -->
+                        <div class="carousel-container" data-project="proj-3">
+                            <div class="carousel-track">
+                                <div class="carousel-image-wrapper active"><img src="img/dash-comercial/dashboard-comercial0.png" alt="Dashboard Comercial 1" class="carousel-img"></div>
+                                <div class="carousel-image-wrapper"><img src="img/dash-comercial/dahsboard-comercial1.png" alt="Dashboard Comercial 2" class="carousel-img"></div>
+                            </div>
+                            <!-- Controles -->
+                            <button class="carousel-ctrl prev" aria-label="Anterior"><i class="fa-solid fa-chevron-left"></i></button>
+                            <button class="carousel-ctrl next" aria-label="Próximo"><i class="fa-solid fa-chevron-right"></i></button>
+                            <!-- Dots -->
+                            <div class="carousel-dots">
+                                <span class="dot active" data-slide="0"></span>
+                                <span class="dot" data-slide="1"></span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info-col">
+                        <div class="project-tags">
+                            <span class="project-tag">Comercial</span>
+                            <span class="project-tag">DAX Avançado</span>
+                            <span class="project-tag">Vendas</span>
+                        </div>
+                        <h4>Executive Sales & Commercial BI</h4>
+                        <div class="project-client-badge">Consultoria PJ</div>
+                        <p>
+                            Painel executivo financeiro e comercial de alta performance com cálculos avançados de ROI contábil, projeções de vendas comerciais, cruzamento de metas de vendedores e governança com restrição de acesso a nível de usuário.
+                        </p>
+                        <button class="btn-primary btn-open-case" data-project="proj-3">
+                            Ver Detalhes do Case <i class="fa-solid fa-circle-info"></i>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SEÇÃO CONTATO & WHATSAPP GIGANTE -->
+        <section class="section-container contact-section" id="contact">
+            <div class="contact-grid">
+                
+                <div class="contact-info">
+                    <div class="section-badge">Contato Rápido</div>
+                    <h3>Vamos construir o seu próximo <span>Painel de Sucesso</span>?</h3>
+                    <p>
+                        Seja para contratar meus serviços como <strong>PJ</strong>, realizar uma implantação de Power BI altamente profissional do zero, estruturar seu Data Warehouse, ou desenhar dashboards que impressionam diretores nacionais e internacionais, meu canal de comunicação principal e mais veloz é o <strong>WhatsApp</strong>.
+                    </p>
+                    <p style="color: var(--text-high); font-family: var(--font-mono); font-size: 0.95rem;">
+                        <i class="fa-solid fa-envelope" style="color: var(--neon-cyan); margin-right: 8px;"></i> gustavo.rossa@outlook.com.br<br>
+                        <i class="fa-solid fa-location-dot" style="color: var(--neon-cyan); margin-right: 8px; margin-top: 10px;"></i> Santa Catarina, Brasil (Atendimento Global Remoto)
+                    </p>
+                </div>
+
+                <!-- Painel WhatsApp de Alta Conversão -->
+                <div class="whatsapp-big-card glass-panel" id="whatsapp-box">
+                    <span class="whatsapp-badge-pj">PJ ATIVO</span>
+                    <div class="whatsapp-icon-wrapper">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </div>
+                    <h4>Enviar Mensagem Direta</h4>
+                    <p>Inicie uma conversa imediata no WhatsApp oficial do Gustavo Rossa para agendamentos ou orçamentos rápidos.</p>
+                    
+                    <a href="https://api.whatsapp.com/send?phone=5548999439037&text=Olá%20Gustavo,%20tudo%20bem?%20Vi%20seu%20portfólio%20e%20quero%20conversar%20mais%20sobre%20soluções%20de%20BI" target="_blank" class="btn-whatsapp-large" id="btn-large-whatsapp">
+                        <i class="fa-brands fa-whatsapp"></i> Chamar no WhatsApp
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+        <div class="footer-copyright">
+            <span>© 2026 Gustavo Rossa. Todos os direitos reservados.</span>
+            <span>Desenvolvido com foco analítico & inovação.</span>
+            <div class="social-links">
+                <!-- WhatsApp -->
+                <a href="https://api.whatsapp.com/send?phone=5548999439037&text=Olá%20Gustavo,%20tudo%20bem?%20Vi%20seu%20portfólio%20e%20quero%20conversar%20mais%20sobre%20soluções%20de%20BI" target="_blank" class="social-icon" title="WhatsApp" id="social-wa">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+                <!-- LinkedIn (Placeholder) -->
+                <a href="https://linkedin.com" target="_blank" class="social-icon" title="LinkedIn" id="social-li">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+                <!-- GitHub (Placeholder) -->
+                <a href="https://github.com" target="_blank" class="social-icon" title="GitHub" id="social-gh">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL DE DETALHES TÉCNICOS DO CASE STUDY -->
+    <div id="case-modal" class="modal-overlay">
+        <div class="modal-wrapper glass-panel">
+            <button class="modal-close" id="modal-close-btn" aria-label="Fechar">&times;</button>
+            <div class="modal-grid">
+                
+                <!-- Coluna Esquerda: Slider HD -->
+                <div class="modal-visual-col">
+                    <div class="modal-carousel-container">
+                        <div class="modal-carousel-track" id="modal-carousel-track">
+                            <!-- Inserido dinamicamente via JS -->
+                        </div>
+                        <button class="modal-carousel-ctrl prev" id="modal-carousel-prev" aria-label="Anterior"><i class="fa-solid fa-chevron-left"></i></button>
+                        <button class="modal-carousel-ctrl next" id="modal-carousel-next" aria-label="Próximo"><i class="fa-solid fa-chevron-right"></i></button>
+                        <div class="modal-carousel-dots" id="modal-carousel-dots">
+                            <!-- Inserido dinamicamente via JS -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Coluna Direita: Dados Analíticos -->
+                <div class="modal-info-col">
+                    <div class="modal-header-info">
+                        <span class="modal-tag" id="modal-case-tag">Categoria</span>
+                        <h3 id="modal-case-title">Título do Dashboard</h3>
+                        <div class="modal-company" id="modal-case-company">Empresa Cliente</div>
+                    </div>
+                    
+                    <div class="modal-details-scroll">
+                        <div class="modal-detail-block">
+                            <h5><i class="fa-solid fa-triangle-exclamation" style="color: var(--neon-purple);"></i> O DESAFIO DE NEGÓCIO</h5>
+                            <p id="modal-case-challenge">Breve descrição do desafio comercial...</p>
+                        </div>
+                        
+                        <div class="modal-detail-block">
+                            <h5><i class="fa-solid fa-gears" style="color: var(--neon-cyan);"></i> A SOLUÇÃO TÉCNICA</h5>
+                            <p id="modal-case-solution">Detalhamento técnico da modelagem, DAX, Power Query...</p>
+                        </div>
+                        
+                        <div class="modal-detail-block">
+                            <h5><i class="fa-solid fa-chart-line" style="color: var(--neon-green);"></i> IMPACTO & RESULTADOS</h5>
+                            <p id="modal-case-impact">Métricas de produtividade, ROI ou automações geradas...</p>
+                        </div>
+
+                        <div class="modal-detail-block">
+                            <h5><i class="fa-solid fa-code" style="color: var(--text-high);"></i> TECNOLOGIAS APLICADAS</h5>
+                            <div class="modal-tech-tags" id="modal-case-tech">
+                                <!-- Tags inseridas via JS -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Botão WhatsApp com Ação Direta -->
+                    <div class="modal-cta">
+                        <a href="#" target="_blank" class="btn-whatsapp-large" id="modal-case-whatsapp-btn">
+                            <i class="fa-brands fa-whatsapp"></i> Solicitar Demonstração deste Painel
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Lógica Interativa Javascript -->
+    <script src="app.js"></script>
+</body>
+</html>
